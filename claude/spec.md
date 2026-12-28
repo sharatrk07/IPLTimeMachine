@@ -202,9 +202,9 @@ Gemini Pro subscribers can claim [$10 a month in Google Cloud credits](https://d
 
 ## Roadmap
 
-*Diagram: Version 1 takes about 31 weeks (roadmap · 10 phases over 31 weeks)*
+*Diagram: Version 1 takes about 28 weeks (roadmap · 10 phases over 28 weeks)*
 
-Week 1 · Week 11 · Week 21 · Week 31\
+Week 1 · Week 11 · Week 21 · Week 28\
 0\. Setup and first deploy\
 1\. Data import\
 2\. Timeline and seasons\
@@ -216,7 +216,7 @@ Week 1 · Week 11 · Week 21 · Week 31\
 8\. Chatbot\
 9\. Login, polish, launch
 
-The 31 weeks are an estimate at 15–20 hours a week. Phases move only when their “done” tests pass.
+The 28 weeks are an estimate at 15–20 hours a week. Phases move only when their “done” tests pass.
 
 | Week | Tasks | What you learn |
 | --- | --- | --- |
@@ -234,23 +234,20 @@ The 31 weeks are an estimate at 15–20 hours a week. Phases move only when thei
 | 12 | Run and wicket leaders, player growth | SQL window functions |
 | 13 (from 22 Mar 2027) | Live endpoint with caching | Caching, outside APIs |
 | 14 | Live panel and failure messages | Error handling |
-| 15 | Strike rate, economy, toss, venues | Cricket statistics in SQL |
-| 16 | Season filter and speed-up | Summary tables, indexes |
-| 17 | Player search and profile | Debounced search, paging |
-| 18 | Team profile | Reusable components |
-| 19 | Batter vs bowler matchups | Joins |
-| 20 | Auction price import and history | Matching records across sources |
-| 21 | Compare two players or teams | Page state |
-| 22 | Phase analysis graphs | Deeper aggregation |
-| 23 | Shareable links | URL parameters |
-| 24 | Move the 3D player into React | Three.js basics |
-| 25 | Jersey colours, names, popup, fallback image | 3D performance on phones |
-| 26 | Define chatbot queries; connect Gemini | Tool calling |
-| 27 | Chat screen with “View card” | Chat interfaces |
-| 28 | Test questions, request limits | Testing AI answers |
-| 29 | Google sign-in | Spring Security |
-| 30 | Favourites and saved comparisons | Authorisation |
-| 31 | Accessibility, speed, README, demo | Release checklist |
+| 15 | Trends, toss, venues, season filter and speed-up | Cricket statistics in SQL, indexes |
+| 16 | Player search and profile | Debounced search, paging |
+| 17 | Team profile | Reusable components |
+| 18 | Batter vs bowler matchups | Joins |
+| 19 | Auction price import and history | Matching records across sources |
+| 20 | Compare two players or teams; shareable links | Page state, URL parameters |
+| 21 | Phase analysis graphs | Deeper aggregation |
+| 22 | Move the 3D player into React | Three.js basics |
+| 23 | Jersey colours, names, popup, fallback image | 3D performance on phones |
+| 24 | Define chatbot queries; connect Gemini | Tool calling |
+| 25 | Chat screen with “View card” | Chat interfaces |
+| 26 | Test questions, request limits | Testing AI answers |
+| 27 | Google sign-in, favourites and saved comparisons | Spring Security, authorisation |
+| 28 | Accessibility, speed, README, demo | Release checklist |
 
 ## Risks, open questions and Version 2
 

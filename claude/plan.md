@@ -19,6 +19,7 @@ shareable links, auction prices (2018 onwards), 3D player popup, data-only chatb
 - Quality and stability come before dates.
 
 ## Changes
+- 28 Dec 2026: Version 1 shortened from 31 to 28 weeks by merging small weeks.
 - 28 Dec 2026: title changed from IPL Time Machine to T20 Time Machine.
 - 28 Dec 2026: live scores moved to weeks 13-14 so they can be tested during IPL 2027
   (reported window 27 March to 30 May, not officially confirmed).
